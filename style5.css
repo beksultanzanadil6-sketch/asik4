@@ -1,0 +1,28 @@
+body {
+  font-family: "Poppins", sans-serif;
+  background: #f5f7fa;
+  color: #333;
+  margin: 0;
+}
+
+.navbar .nav-link.active {
+  background: rgba(255, 255, 255, 0.25);
+  border-radius: 6px;
+}
+
+.card {
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+}
+
+footer {
+  background: #f1f5f9;
+  border-top: 1px solid #e2e8f0;
+  color: #64748b;
+  font-size: 15px;
+  margin-top: auto;
+}

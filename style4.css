@@ -1,0 +1,19 @@
+body {
+  background: #f9fafb;
+  font-family: "Poppins", sans-serif;
+  color: #333;
+  margin: 0;
+}
+
+.navbar .nav-link.active {
+  background: rgba(255, 255, 255, 0.25);
+  border-radius: 6px;
+}
+
+footer {
+  background: #f1f5f9;
+  border-top: 1px solid #e2e8f0;
+  color: #64748b;
+  font-size: 15px;
+  margin-top: auto;
+}
